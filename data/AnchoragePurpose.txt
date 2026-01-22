@@ -1,0 +1,3 @@
+Vessel_Type	Location_From	Location_To	Anchorage_Purpose	Count
+TU	SEAE	AWQI	IC	1742
+BA	SEAW	ACBTH	IC	1096

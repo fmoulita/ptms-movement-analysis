@@ -1,0 +1,4 @@
+pandas
+pywebview
+
+#python312 -m pip install -r requirements.txt

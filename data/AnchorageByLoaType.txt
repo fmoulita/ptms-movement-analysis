@@ -1,0 +1,7 @@
+Vessel_Type	LOA	Anchorage_Purpose
+TU	0	IC
+TU	10	IC
+TU	11	IC
+TU	12	TB
+TU	13	IC
+TU	14	IC

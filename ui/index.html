@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PTMS Movement Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+    <div class="card">
+        <h1>PTMS Movement Analysis</h1>
+
+        <p class="subtitle">
+            Analyze historical PTMS vessel movement data<br>
+            for traffic patterns & insights
+        </p>
+
+        <div class="actions">
+            <button class="btn primary" onclick="selectRawPTMS()">
+                📁 I have Raw PTMS Data
+            </button>
+
+            <button class="btn secondary" disabled>
+                📊 I Already Pre-Processed PTMS Data
+            </button>
+        </div>
+
+        <div id="status" class="status"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

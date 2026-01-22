@@ -1,0 +1,20 @@
+Vessel_ID  Type LOA    Beam    GT         DraftHeight       Movement_ID Location_From  Location_ToTB   TS   WO   WB   CC   RP   CO   LU   IC   UR   Start_Time                     End_Time
+17         TU   16     6.0     50         2.0  10.0         6018350     YTV14          YTDK3                                                      Apr 13 2023  5:41PM            Apr 13 2023  5:56PM
+17         TU   16     6.0     50         2.0  10.0         6018350     YTDK3          YTV14                                                      Apr 14 2023  4:19PM            Apr 14 2023  5:22PM
+17         TU   16     6.0     50         2.0  10.0         6018350     YTV14          BSS2                                                       Apr 14 2023  9:45PM            Apr 15 2023 12:26AM
+17         TU   16     6.0     50         2.0  10.0         6018350     BSS2           CM01                                                       Apr 27 2023  6:54AM            Apr 27 2023 10:25AM
+17         TU   16     6.0     50         2.0  10.0         6018350     CM01           CM02                                                       Apr 27 2023  6:45PM            Apr 27 2023  6:58PM
+17         TU   16     6.0     50         2.0  10.0         6018350     CM02           BSS2                                                       Apr 28 2023  8:08AM            Apr 28 2023 12:22PM
+17         TU   16     6.0     50         2.0  10.0         6018350     BSS2           YTV14                                                      Apr 28 2023  2:45PM            Apr 28 2023  3:23PM
+206        CH   175    28.0    20573      6.8  36.0         6583077     SEAE           SEAW                                                       Apr 11 2023 10:21AM            Apr 11 2023  6:13PM
+234        CT   202    32.0    30495      11.4 45.0         6579697     SEAE           PEBGA                                                      Apr 12 2023  4:05AM            Apr 12 2023  4:05AM
+234        CT   202    32.0    30495      11.4 45.0         6579697     PEBGA          P22                                                        Apr 12 2023  4:05AM            Apr 12 2023  5:50AM
+234        CT   202    32.0    30495      11.4 45.0         6579697     P22            SEAW                                                       Apr 13 2023  7:35AM            Apr 13 2023  8:45AM
+234        CT   202    32.0    30495      11.8 45.0         6584335     SEAW           PWBGA                                                      Apr 18 2023  7:00PM            Apr 18 2023  7:00PM
+234        CT   202    32.0    30495      11.8 45.0         6584335     PWBGA          P15                                                        Apr 18 2023  8:25PM            Apr 18 2023  9:30PM
+234        CT   202    32.0    30495      9.7  45.0         6584335     P15            SEAW                                                       Apr 19 2023  3:55PM            Apr 19 2023  5:10PM
+234        CT   202    32.0    30495      12.2 44.0         6588671     SEAE           PEBGA                                                      Apr 24 2023  8:10AM            Apr 24 2023  8:10AM
+234        CT   202    32.0    30495      12.2 44.0         6588671     PEBGA          AWH                     Y                                  Apr 24 2023  8:10AM            Apr 24 2023  9:30AM
+234        CT   202    32.0    30495      12.2 44.0         6588671     AWH            P15                     Y                                  Apr 24 2023 11:00AM            Apr 24 2023 12:15PM
+234        CT   202    32.0    30495      11.0 45.0         6588671     P15            SEATP                                                      Apr 25 2023 10:10PM            Apr 25 2023 11:25PM
+234        CT   202    32.0    30495      11.6 45.0         6592520     SEATP          SEAE                                                       Apr 27 2023  3:10PM            Apr 27 2023  6:51PM

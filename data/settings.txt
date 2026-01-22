@@ -1,0 +1,2 @@
+### GENERAL USE ###
+ptmsFileDir	str	C:\\Users\\della\\Work\\Simplus\\Pre Processing PTMS Data\\data\\ptms_2021
